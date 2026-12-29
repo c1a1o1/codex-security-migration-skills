@@ -2,6 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Validator](https://img.shields.io/badge/self--test-python%20scripts%2Fvalidate.py-blue)](#verify)
+[![Directory](https://img.shields.io/badge/Directory-freecodexskills.top-0f766e)](https://www.freecodexskills.top)
 
 A **compositional Codex CLI security & refactoring pack** combining four `SKILL.md` playbooks with a zero-dependency Python unified-diff risk scanner (`scripts/diff_risk_scanner.py`) for catching payment, webhook, SQL, auth, and secret regressions before merge.
 
@@ -27,3 +28,11 @@ python3 scripts/validate.py
 # Scan your current git diff:
 git diff | python3 scripts/diff_risk_scanner.py --format markdown
 ```
+
+## Live Setup Guide, Interactive Tools & More
+
+- **Setup Guide & Overview**: [Free Codex Skills — codex-security-migration-skills](https://www.freecodexskills.top/tool/codex-security-migration-skills)
+- **Browse Category**: [Security Audits on Free Codex Skills](https://www.freecodexskills.top/category/security-audits)
+- **Free Interactive Tools**: [Token Calculator, Config Generator & Quota Reset Estimator](https://www.freecodexskills.top/tools)
+- **Guides & Playbooks**: [Practical setup guides on Free Codex Skills](https://www.freecodexskills.top/guides)
+- **Submit or Request Custom Work**: [Submit a skill](https://www.freecodexskills.top/submit) · [Custom engineering & integrations](https://www.freecodexskills.top/custom-dev)

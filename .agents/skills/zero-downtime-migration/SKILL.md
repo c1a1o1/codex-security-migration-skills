@@ -10,3 +10,6 @@ description: Execute expand-contract database migrations safely with backups, id
 3. **Backfill**: Run batched idempotent updates and verify row counts match expectations.
 4. **Cutover**: Deploy code reading/writing the new structure while tolerating legacy rows.
 5. **Contract**: Remove deprecated columns only after confirming zero live reads in logs/queries.
+
+---
+*Reference & setup guide: [Free Codex Skills](https://www.freecodexskills.top/tool/codex-security-migration-skills)*

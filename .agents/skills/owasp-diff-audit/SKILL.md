@@ -12,3 +12,6 @@ description: Audit a git diff for injection, auth bypass, SSRF, insecure webhook
    - Multi-step credit/balance/order updates run inside a single DB transaction with row locks.
    - External URL fetches validate scheme and block internal/metadata IPs.
 3. Produce a prioritized list (High/Medium/Low) with exact remediation diffs.
+
+---
+*Reference & setup guide: [Free Codex Skills](https://www.freecodexskills.top/tool/codex-security-migration-skills)*
