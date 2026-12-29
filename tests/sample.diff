@@ -1,0 +1,7 @@
+diff --git a/app/payment.php b/app/payment.php
+--- a/app/payment.php
++++ b/app/payment.php
+@@ -1,3 +1,6 @@
++$sql = "SELECT * FROM orders WHERE id = " . $id;
++$ch_opt = [CURLOPT_SSL_VERIFYPEER => false];
++if ($webhook === 'paid') { $credited = 1; }

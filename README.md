@@ -1,0 +1,29 @@
+# Codex Security & Migration Skills
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Validator](https://img.shields.io/badge/self--test-python%20scripts%2Fvalidate.py-blue)](#verify)
+
+A **compositional Codex CLI security & refactoring pack** combining four `SKILL.md` playbooks with a zero-dependency Python unified-diff risk scanner (`scripts/diff_risk_scanner.py`) for catching payment, webhook, SQL, auth, and secret regressions before merge.
+
+> Curated alongside the [Free Codex Skills Directory](https://www.freecodexskills.top) — explore more Codex security skills, migration guides, and `AGENTS.md` blueprints.
+
+## What's Inside
+
+| Component | Path | Problem Solved |
+|---|---|---|
+| Diff Risk Scanner CLI | [`scripts/diff_risk_scanner.py`](scripts/diff_risk_scanner.py) | Scores unified diffs for auth, SQL, webhook, payment, and secret risks |
+| OWASP Diff Audit Skill | [`.agents/skills/owasp-diff-audit/SKILL.md`](.agents/skills/owasp-diff-audit/SKILL.md) | Structured security review scoped to changed lines |
+| Zero-Downtime Migration Skill | [`.agents/skills/zero-downtime-migration/SKILL.md`](.agents/skills/zero-downtime-migration/SKILL.md) | Expand-contract DB schema migration playbook with rollback |
+| Dependency Bump Triage Skill | [`.agents/skills/dependency-bump-triage/SKILL.md`](.agents/skills/dependency-bump-triage/SKILL.md) | Safe major/minor upgrade audit and lockfile verification |
+| Dead Code Pruner Skill | [`.agents/skills/dead-code-pruner/SKILL.md`](.agents/skills/dead-code-pruner/SKILL.md) | Removes verified unused symbols without breaking dynamic callers |
+
+## Quick Usage
+
+```bash
+git clone https://github.com/c1a1o1/codex-security-migration-skills.git
+cd codex-security-migration-skills
+python3 scripts/validate.py
+
+# Scan your current git diff:
+git diff | python3 scripts/diff_risk_scanner.py --format markdown
+```
