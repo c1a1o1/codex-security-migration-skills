@@ -29,6 +29,8 @@ python3 scripts/validate.py
 git diff | python3 scripts/diff_risk_scanner.py --format markdown
 ```
 
+> **More in this category:** Browse **105+ free Codex Security Audits skills** (866+ total in the directory) on [Free Codex Skills](https://www.freecodexskills.top/category/security-audits).
+
 ## Live Setup Guide, Interactive Tools & More
 
 - **Setup Guide & Overview**: [Free Codex Skills — codex-security-migration-skills](https://www.freecodexskills.top/tool/codex-security-migration-skills)
